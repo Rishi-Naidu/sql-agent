@@ -1,0 +1,9 @@
+streamlit
+langchain>=0.1.0
+langchain-openai>=0.0.5
+python-dotenv
+tiktoken
+pandas
+sqlite3
+requests
+pydantic
